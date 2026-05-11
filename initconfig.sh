@@ -259,7 +259,14 @@ generate_config_file() {
             \"ErrorPath\": \"/etc/V2bX/error.log\"
         },
         \"OutboundConfigPath\": \"/etc/V2bX/custom_outbound.json\",
-        \"RouteConfigPath\": \"/etc/V2bX/route.json\"
+        \"RouteConfigPath\": \"/etc/V2bX/route.json\",
+        \"XrayConnectionConfig\": {
+            \"handshake\": 4,
+            \"connIdle\": 300,
+            \"uplinkOnly\": 2,
+            \"downlinkOnly\": 4,
+            \"bufferSize\": 64
+        }
     },"
     fi
 
